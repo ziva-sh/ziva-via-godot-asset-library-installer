@@ -176,4 +176,9 @@ func _get_platform_suffix() -> String:
 			if OS.has_feature("arm64"):
 				return "linux-arm64"
 			return "linux-x64"
+		"Android":
+			if OS.has_feature("arm64"):
+				return "android-arm64"
+			if OS.has_feature("x86_64"):
+				return "android-x64"
 	return ""
