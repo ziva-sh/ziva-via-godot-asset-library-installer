@@ -17,7 +17,7 @@ The dock downloads the latest Ziva plugin zip for your platform from https://git
 
 To uninstall, close Godot, delete the `addons/ziva_agent` and `addons/ziva_installer` folders, and reopen the project.
 
-Other ways to install Ziva (the Ziva installer app or the manual zip): https://ziva.sh/docs/installation
+Other ways to install Ziva (the Ziva installer app or the manual zip): https://ziva.sh/docs/installation. The installer app's source code is public too: https://github.com/ziva-sh/ziva-agent-plugin-installer
 
 ## What it installs
 
